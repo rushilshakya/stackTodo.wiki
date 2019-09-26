@@ -1,5 +1,5 @@
 Welcome to the stackTodo wiki!
 
-https://github.com/rushilshakya/GraceShopper/wiki/Continuous-Integration-and-Deployment
+[CI / CD](https://github.com/rushilshakya/GraceShopper/wiki/Continuous-Integration-and-Deployment)
 
-https://github.com/rushilshakya/GraceShopper/wiki/Logging-into-Travis-and-Heroku
+[Logging to Travis and Heroku](https://github.com/rushilshakya/GraceShopper/wiki/Logging-into-Travis-and-Heroku)
