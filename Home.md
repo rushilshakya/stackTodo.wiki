@@ -9,3 +9,5 @@ https://still-dawn-76865.herokuapp.com/ | https://git.heroku.com/still-dawn-7686
 git push heroku master
 
 npm run deploy
+
+heroku run bash
